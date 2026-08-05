@@ -1,0 +1,24 @@
+# Virtual Environments
+.venv/
+venv/
+env/
+
+# Environment variables & Secrets
+.env
+*.env
+
+# Python cache & build files
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Vector database & log files
+data/chroma_db/
+server.log
+
+# System & Editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
